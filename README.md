@@ -36,7 +36,9 @@ I'm Madhu. I spent three years in travel operations at TripFactory and Thomas Co
 
 - **[How We Caught an LLM Scoring Bug and Fixed It Without Compromising Our Research](https://hackernoon.com/how-we-caught-an-llm-scoring-bug-and-fixed-it-without-compromising-our-research)**: HackerNoon, Oct 2026, with Kruthik Jadhav. A "0 out of 42" model failure that turned out to be our own parser.
 - **[A Journal Asked for Three Seeds. We Had a Laptop and €0](https://hackernoon.com/a-journal-asked-for-three-seeds-we-had-a-laptop-and-euro0)**: HackerNoon, Nov 2026, with Kruthik Jadhav. How we reran a study three times on free GPUs to meet a reviewer's request.
-- **Benchmark Artefacts in Automated Vulnerability Detection: A Diagnostic Study of the Juliet C/C++ Test Suite**: K. Jadhav and M. Sudhan, CSNet 2026 (10th Cyber Security in Networking Conference). An extended journal version is in progress.
+- **[Rethinking Juliet: Label Validity, Structural Shortcuts, and Transfer in Learned Vulnerability Detection](https://doi.org/10.1109/ACCESS.2026.3764936)**: K. Jadhav and M. Sudhan, IEEE Access, 2026 (open access).
+- **[Benchmark Artefacts in Automated Vulnerability Detection: A Diagnostic Study of the Juliet C/C++ Test Suite](https://ieeexplore.ieee.org/document/11811344/)**: K. Jadhav and M. Sudhan, IEEE CSNet 2026 (10th Cyber Security in Networking Conference).
+- All papers, summaries and BibTeX: [smadhu6364-beep/research](https://github.com/smadhu6364-beep/research)
 
 ## 🏎️ Selected work
 
