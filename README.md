@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Titillium+Web&weight=700&size=22&pause=1300&color=E10600&center=true&vCenter=true&width=700&lines=Data+analyst+in+the+making+%7C+MSc+%40+DCU+Dublin;SQL+%E2%80%A2+Python+%E2%80%A2+Power+BI;Published+on+LLM+evaluation+and+benchmark+validity;Open+to+graduate+analyst+roles+in+Dublin" alt="Typing intro" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Titillium+Web&weight=700&size=22&pause=1300&color=E10600&center=true&vCenter=true&width=700&lines=Data+analyst+in+the+making+%7C+MSc+%40+DCU+Dublin;SQL+%E2%80%A2+Python+%E2%80%A2+Power+BI;Spreading+SEC+filings+for+20+Irish+companies;Published+on+LLM+evaluation+and+benchmark+validity;Open+to+graduate+analyst+roles+in+Dublin" alt="Typing intro" /></a>
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/Now-MSc%20Business%20Analytics%20%C2%B7%20DCU-15181d?style=for-the-badge&labelColor=E10600" />
   <a href="mailto:smadhu6364@gmail.com"><img src="https://img.shields.io/badge/Email-smadhu6364%40gmail.com-15181d?style=for-the-badge&logo=gmail&logoColor=white&labelColor=EA4335" /></a>
   <a href="https://www.linkedin.com/in/madhu-sudhan-a966b3225/"><img src="https://img.shields.io/badge/LinkedIn-Madhu%20Sudhan%20Srinivas-15181d?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2" /></a>
-  <a href="https://smadhu6364-beep.github.io"><img src="https://img.shields.io/badge/Portfolio-Albert%20Park%20edition-15181d?style=for-the-badge&logo=formula1&logoColor=white&labelColor=E10600" /></a>
+  <a href="https://madhu.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-madhu.is--a.dev-15181d?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=E10600" /></a>
 </p>
 
 ## 🚦 Lights out
@@ -40,13 +40,36 @@ I'm Madhu. I spent three years in travel operations at TripFactory and Thomas Co
 - **[Benchmark Artefacts in Automated Vulnerability Detection: A Diagnostic Study of the Juliet C/C++ Test Suite](https://ieeexplore.ieee.org/document/11811344/)**: K. Jadhav and M. Sudhan, IEEE CSNet 2026 (10th Cyber Security in Networking Conference).
 - All papers, summaries and BibTeX: [smadhu6364-beep/research](https://github.com/smadhu6364-beep/research)
 
+## 🏦 Credit desk: who borrowed since their last annual report?
+
+My [credit monitor](https://github.com/smadhu6364-beep/irish-corporate-credit) reads SEC filings for 20 Irish-incorporated companies, adjusts them the way rating agencies do and checks every quarterly balance sheet against the last annual one. Latest catches (10-Q of 30 Sep 2026):
+
+| Company | Debt at last 10-K | Debt at latest 10-Q | Leverage then → pro forma now |
+|---|---|---|---|
+| Eaton | $9.9bn | $20.1bn | 1.7x → 3.2x |
+| Aon | $15.2bn | $28.0bn | 3.4x → 6.1x |
+| nVent | $1.6bn | $2.2bn | 2.0x → 2.7x |
+| Alkermes | $0 | $1.5bn | 0.2x → 5.2x |
+
+<sub>Pro forma = latest debt over last annual adjusted EBITDA, before any EBITDA the new money buys. Learning project, not a credit rating. [Method and limits](https://github.com/smadhu6364-beep/irish-corporate-credit#how-it-works-read-this-to-learn-the-method) · [roadmap](https://github.com/smadhu6364-beep/irish-corporate-credit/issues)</sub>
+
 ## 🏎️ Selected work
 
 <table>
 <tr>
 <td colspan="2" valign="top">
 
-### [Vendor SLA Monitor](https://github.com/smadhu6364-beep/vendor-sla-monitor) 🆕 · [live dashboard](https://madhu.is-a.dev/vendor-sla-monitor/)
+### [Irish corporate credit monitor](https://github.com/smadhu6364-beep/irish-corporate-credit) 🆕
+Spreads 5 years of SEC filings for 20 Irish-incorporated companies (Medtronic, Accenture, CRH, Eaton, Linde, Aon): 3,321 figures, each traced to its filing. S&P-style lease, impairment and acquired-R&D adjustments, financial risk profile, a -20% EBITDA downside case, covenant headroom and maturity walls, and a credit memo per company with questions for a credit committee. All 20 in about 5 seconds; 295 data-quality checks and 60 tests.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/SEC%20EDGAR-XBRL-15181d?style=flat-square" /> <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" /> <img src="https://img.shields.io/badge/Credit-analysis-0B5394?style=flat-square" /> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### [Vendor SLA Monitor](https://github.com/smadhu6364-beep/vendor-sla-monitor) · [live dashboard](https://madhu.is-a.dev/vendor-sla-monitor/)
 Monitors 6 outsourced data-labelling vendors over 26 weeks (simulated data): a DuckDB SQL SLA scorecard, a p-chart and a CUSUM for quality, and invoice reconciliation against our own hours log. Caught a 7% over-billed invoice (€5,974) before payment, puts a euro cost on every incident and ranks the vendors. 14 pytest tests prove it finds all 5 planted problems; GitHub Actions runs them on every push.
 
 <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/SPC-p--chart%20%2B%20CUSUM-15181d?style=flat-square" /> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
@@ -114,7 +137,7 @@ Trip-planning and booking front end built from my travel-operations background: 
 | Team | Role | Season |
 |---|---|---|
 | **Thomas Cook India** | Operations Executive | Apr – Sep 2026 |
-| **TripFactory.com** | Subject Matter Expert, NexusDMC | May 2024 – Mar 2026 |
+| **TripFactory.com** | Subject Matter Expert, NexusDMC | May 2024 – Apr 2026 |
 | **TripFactory.com** | Destination Expert | Oct 2023 – May 2024 |
 | **Immensphere** | Data Science Intern | May – Jul 2022 |
 
@@ -182,4 +205,4 @@ _Last updated 2026-12-25 12:47 UTC_
 
 ---
 
-<p align="center"><b>Box, box:</b> <a href="mailto:smadhu6364@gmail.com">smadhu6364@gmail.com</a> · <a href="https://www.linkedin.com/in/madhu-sudhan-a966b3225/">LinkedIn</a> · <a href="https://smadhu6364-beep.github.io">Portfolio</a></p>
+<p align="center"><b>Box, box:</b> <a href="mailto:smadhu6364@gmail.com">smadhu6364@gmail.com</a> · <a href="https://www.linkedin.com/in/madhu-sudhan-a966b3225/">LinkedIn</a> · <a href="https://madhu.is-a.dev">Portfolio</a></p>
